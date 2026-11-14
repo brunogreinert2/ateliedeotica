@@ -45,6 +45,16 @@ Verificado: desktop e celular (375 px, sem rolagem lateral), tema sépia e
 azul-noite, formulário de ponta a ponta até o WhatsApp, os nove temas dentro
 do contraste.
 
+**Depois, no mesmo dia, a pedido do Bruno** — o sítio passou a se comportar
+como o Pedra Angular na leitura: (1) a barra não engrossa com o A+ (nem o
+cabeçalho, nem os painéis); (2) o painel de aparência ganhou as escolhas do
+app-leitura — peso da letra, espaço entre letras, espaço entre linhas — além
+de cores e fonte, com os mesmos valores; A−/A+ vai de 12 a 256 px. Medido em
+celular com letra de 18, 36, 74 e 256 px: barra com 61 px sempre, e nenhuma
+página rola de lado. Tudo isso mora na ferramenta (vale para o futuro sítio
+de livros); ver "Três unidades" e "As escolhas de leitura" no CLAUDE.md dela.
+É a base para as "leituras mais densas" que ele pretende publicar aqui.
+
 **Achado que quase passou:** o app-leitura mudou o tema padrão em outubro (o
 `:root` deixou de ser o sépia). A ferramenta lia o padrão pela posição e
 teria publicado o site em preto e branco. Corrigido lá — ver "Os temas" no

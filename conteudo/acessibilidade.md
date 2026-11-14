@@ -24,7 +24,7 @@ em **Cardo**, uma serifada de tradição renascentista.
 
 - Corpo base de **{{corpo_base}}**, a partir da letra configurada no seu
   aparelho — se você já aumentou a letra no sistema, o site respeita.
-- Entrelinha de **{{entrelinha}}**.
+- Entrelinha de **{{entrelinha}}**, que você pode fechar ou abrir (veja abaixo).
 - Medida máxima de **{{medida}}** por linha, a extensão confortável para o
   olho voltar ao começo da linha seguinte sem se perder.
 - Alinhado à esquerda, **sem justificação**: o espaço entre as palavras é
@@ -38,12 +38,34 @@ No topo de toda página há uma barra com quatro controles, sempre na mesma
 ordem e no mesmo lugar:
 
 - **Φ** abre o mapa do site inteiro.
-- **A−** e **A+** diminuem e aumentam a letra de verdade — o texto se
-  recompõe, não é um zoom da tela. A escolha fica guardada no seu navegador.
+- **A−** e **A+** diminuem e aumentam a letra de verdade, de 12 a 256
+  pixels — o texto se recompõe, não é um zoom da tela.
 - **Ξ** abre o sumário da página que você está lendo.
 
-Ao lado deles, **Tema** abre as nove combinações de cor e as três fontes de
-leitura. Tudo navegável pelo teclado, com o foco sempre visível.
+**A barra não engrossa.** Quando você aumenta a letra, só o texto cresce: a
+barra, o cabeçalho e os painéis ficam do tamanho que têm. Quem aumenta a
+letra quer mais texto na tela, não mais barra. (Eles seguem a letra que você
+configurou no aparelho — esse é o ajuste que vale para os botões.)
+
+## A aparência, ao seu modo
+
+Ao lado dos quatro controles, **Tema** abre o painel de aparência. São cinco
+escolhas, as mesmas do aplicativo de leitura que eu mantenho:
+
+- **Cores** — nove esquemas. Os primeiros são os de contraste máximo, para
+  baixa visão; depois vêm os de conforto, para leitura longa.
+- **Fonte de leitura** — Atkinson Hyperlegible, uma serifada de livro, ou
+  OpenDyslexic, de base pesada, contra a troca de *b* e *d*.
+- **Peso da letra** — fina, média ou grossa. A grossa devolve o traço fino
+  que some quando a vista borra.
+- **Espaço entre letras** — afastar as letras ajuda quando elas parecem
+  coladas, o que é comum no [astigmatismo](/guia/astigmatismo). O espaço
+  entre palavras acompanha, para a palavra não se desmanchar.
+- **Espaço entre linhas** — linhas mais afastadas ajudam quando a de cima
+  parece cair sobre a de baixo, como no [ceratocone](/guia/ceratocone).
+
+Tudo isso fica guardado só no seu navegador, e **Restaurar o padrão** desfaz
+de uma vez. Tudo é navegável pelo teclado, com o foco sempre visível.
 
 ## Nove temas, medidos
 

@@ -13,7 +13,7 @@
 .prisma-a{fill:none;stroke:currentColor;stroke-width:3;stroke-linejoin:round}
 .prisma-raio{stroke:currentColor;stroke-width:3;stroke-linecap:round}
 .prisma figcaption{font-family:var(--fonte-titulo);font-style:italic;font-size:1rem;
-  text-align:center;margin-top:.8rem;line-height:1.4}
+  text-align:center;margin-top:calc(var(--m) * .8);line-height:1.4}
 
 @media (prefers-reduced-motion:no-preference){
   .js .prisma-raio{stroke-dasharray:210;stroke-dashoffset:210;
@@ -36,7 +36,7 @@
 .marca-desenho{width:2.1em;height:auto;flex:none}
 
 /* ----- A lente convergente (página do atendimento) ----- */
-.figura-lente{margin:2rem 0;padding:1.5rem 1.25rem 1rem;background:var(--color-surface);
+.figura-lente{margin:calc(var(--m) * 2) 0;padding:calc(var(--m) * 1.5) calc(var(--m) * 1.25) calc(var(--m) * 1);background:var(--color-surface);
   border:1px solid var(--color-border);border-radius:var(--app-raio);max-width:34rem}
 .figura-lente svg{display:block;width:100%;height:auto}
 .figura-lente figcaption{font-family:var(--fonte-titulo);font-style:italic;
@@ -52,5 +52,5 @@
 
 /* ----- As simulações de visão do guia: são imagens de texto sobre papel
    claro, então levam moldura para não boiar nos temas escuros ----- */
-.simulacao figure{margin:0 0 1.4rem;max-width:44rem}
+.simulacao figure{margin:0 0 calc(var(--m) * 1.4);max-width:44rem}
 .simulacao img{border:1px solid var(--color-borda-ui);border-radius:.3rem;background:#e9e2d3}
