@@ -5,13 +5,14 @@
 # `chave = "valor"` precisa começar com # para ser comentário.
 #
 # Campo vazio = PENDÊNCIA. O site ainda é gerado, mas mostra "[a preencher]"
-# em destaque no lugar, e `python gerar.py --publicar` se recusa a gerar
+# em destaque no lugar, e `gerar.py --publicar` se recusa a gerar
 # enquanto houver algum. Assim nada vai ao ar pela metade sem ninguém ver.
 
 nome = "Ateliê de Ótica"
 dominio = "ateliedeotica.com.br"
 cidade = "Porto Alegre"
 uf = "RS"
+bairro = "Bom Jesus"
 
 # Só dígitos, com 55 e DDD — é o que o link do WhatsApp precisa.
 whatsapp = "5551993231660"
@@ -22,12 +23,29 @@ email = "ateliedeotica@gmail.com"
 
 endereco = "Rua Bom Jesus, 178 — Bairro Bom Jesus"
 cep = "91420-030"
+referencia = "Ao lado do posto de saúde, o Pronto Atendimento Bom Jesus"
 
-horarios = "Com hora marcada"
+# O link do próprio perfil no Google Maps (o mesmo da bio do Instagram).
+mapa_link = "https://maps.app.goo.gl/Xbfw4N72VSm2sAKKA"
+
+horarios = "Segunda a sexta, das 9h às 11h45 e das 13h30 às 18h"
 
 instagram = "ateliedeotica"
 
+# Quem responde tecnicamente pela ótica.
+responsavel = "Bruno Greinert"
+credencial = "Técnico em Óptica · AOOB-104-RS"
+anos_oficio = "14"
+
+# As avaliações no Google. ATUALIZAR de tempos em tempos: o número cresce.
+# Conferido em 14/11/2026.
+avaliacoes_nota = "5,0"
+avaliacoes_total = "129"
+avaliacoes_link = "https://share.google/k7NGyDsVTv65QCZ54"
+
 # Mensagem que já vem escrita quando a pessoa toca em "Agendar pelo WhatsApp".
+# Cada página pode ter a sua (campo `mensagem:` no cabeçalho do .md): é assim
+# que você descobre qual página trouxe a pessoa, sem rastreador nenhum.
 mensagem_agendar = "Olá, Bruno! Vi o site do Ateliê e gostaria de marcar um horário."
 
 # A marca deste sítio. É o que a ferramenta (atelie-gerador) NÃO sabe sozinha:
@@ -36,8 +54,13 @@ mensagem_agendar = "Olá, Bruno! Vi o site do Ateliê e gostaria de marcar um ho
 [marca]
 palavra_destaque = "Ateliê"
 palavra_resto = "de Ótica"
-tagline = ["Ótica com hora marcada em Porto Alegre.", "Critério no lugar da marca."]
+tagline = ["Ótica no bairro Bom Jesus, em Porto Alegre.", "Critério antes da marca."]
+# O tema com que o site abre. É escolha desta casa (o Pedra Angular abre em
+# preto sobre branco; aqui a primeira impressão é a do papel quente).
+tema_padrao = "sepia"
 cta_rotulo = "Agendar"
 cta_destino = "whatsapp:agendar"
 schema_tipo = "Optician"
-schema_descricao = "Ótica com hora marcada. Armações e lentes escolhidas por critério técnico, não por marca."
+schema_descricao = "Ótica no bairro Bom Jesus, em Porto Alegre: óculos de grau, polimento de lentes, remoção de antirreflexo, restauração e consertos de óculos."
+schema_horario = ["Mo-Fr 09:00-11:45", "Mo-Fr 13:30-18:00"]
+imagem_social = "imagens/cartao.png"

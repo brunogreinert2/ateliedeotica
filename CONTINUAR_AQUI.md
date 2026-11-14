@@ -1,71 +1,129 @@
 # Continuar aqui
 
-Atualizado em 2026-09-22 (sessão 2).
-
-**No ar:** https://brunogreinert2.github.io/ateliedeotica/ — repo público
-`brunogreinert2/ateliedeotica`, branch `master`, publicado por Actions a cada
-push (`.github/workflows/deploy.yml`). `site/` NÃO vai no git: nasce no build.
-
-**Marco A feito (2026-09-22):** este repositório é agora só o CANTEIRO. A
-ferramenta virou `brunogreinert2/atelie-gerador` (`C:\Claudetelie-gerador`)
-e o build clona ela e o app-leitura. Gerar aqui:
-`python ../atelie-gerador/gerar.py --sitio .`
+Atualizado em 2026-11-14 (sessão 3).
 
 ## Onde estamos
 
-**Marco 1 construído, falta preencher e publicar.** Marco 2 adiantado.
+**No ar (versão antiga, de setembro):**
+https://brunogreinert2.github.io/ateliedeotica/ — repo público
+`brunogreinert2/ateliedeotica`, branch `master`, publicado por Actions a cada
+push. `site/` não vai no git: nasce no build.
 
-Feito e verificado no navegador (desktop e celular 375 px):
+**No disco, commitado e AINDA NÃO PUBLICADO: a repaginação de 14/11.** Falta
+só o ok do Bruno e um `git push` nos dois repositórios — primeiro o
+`atelie-gerador`, depois este (o build daqui clona a ferramenta).
 
-- `/`, `/atendimento`, `/agendar`, `/sobre`, `/contato` (Marco 1) e
-  `/acessibilidade` (do Marco 2), mais `404.html`, `sitemap.xml`,
-  `robots.txt`, `CNAME` e dados estruturados `schema.org/Optician`.
-- Nove temas lidos do app-leitura; A−/A+ como multiplicador sobre a letra do
-  aparelho (padrão 18 px); Barra Angular; painel de tema e fonte; Ξ monta o
-  sumário dos `h2`. Φ é `<a href="#mapa">` — sem JS leva ao mapa do rodapé.
-- Contraste medido na geração, pior caso entre visão típica e simulações de
-  protanopia/deuteranopia/tritanopia (Machado 2009): **os nove temas passam**
-  em texto (7:1), destaque (7:1) e contorno (3:1). Aceite do Marco 2 cumprido.
-  O alerta antigo da auditoria ("sete de nove fracos") não vale mais para os
-  tokens `--color-*` atuais.
-- Botão de agendar acima da dobra no celular. Herói: desenho de raios
-  atravessando uma lente convergente até o foco (as "duas luzes").
+Este repositório é o canteiro; a ferramenta é `C:\Claude\atelie-gerador`.
+Gerar: `python ../atelie-gerador/gerar.py --sitio .` · preview: porta 4187.
 
-## Falta (Bruno)
+## O que a sessão 3 fez
 
-1. **Apontar o domínio.** O DNS do ateliedeotica.com.br está no registro.br
-   (a.auto.dns.br) e ainda não tem registro A. No painel do registro.br,
-   adicionar quatro A do domínio raiz para 185.199.108.153, 185.199.109.153,
-   185.199.110.153 e 185.199.111.153, e um CNAME de `www` para
-   `brunogreinert2.github.io`. Quando resolver, fechar com:
-   `gh api -X PUT repos/brunogreinert2/ateliedeotica/pages -f cname=ateliedeotica.com.br -F https_enforced=true`
-   O domínio custom NÃO foi configurado ainda de propósito: configurar antes do
-   DNS faria o endereço github.io redirecionar para um domínio que não resolve,
-   derrubando o que já está no ar.
-2. **Revisar o texto com a sua voz.** Escrevi em primeira pessoa a partir da
-   proposta. Conferir em especial:
-   - `atendimento.md`: a ordem e a descrição das 7 etapas e da "análise
-     geométrica" — descrevi pelo que o nome indica, não pela sua prática.
-   - `agendar.md`: "receita de preferência com menos de um ano" e o prazo.
-   - `sobre.md`: a menção aos livros e à protanomalia — o tom é seu?
-   - `inicio.md`: a frase em destaque ("Quem entende o que está usando…").
-3. **Fotos.** Não há foto boa de armação ainda; o que existe é ANTES e DEPOIS
-   de polimento e de remoção de antirreflexo. Isso é melhor do que foto de
-   vitrine: é prova de serviço e é conteúdo. Pendente decidir se vira uma
-   página `/polimento` (serviço + galeria antes/depois) ou uma seção. Precisa
-   de um componente de comparação e de um lugar para as imagens (`imagens/`,
-   copiadas pelo gerar.py).
-4. Perfil da Empresa no Google (fora do site, mas é parte do aceite do Marco 1).
+O site de setembro foi escrito a partir da proposta, sem conhecer o negócio.
+Em 14/11 o Bruno mostrou o perfil no Google, o Instagram, os panfletos e as
+fotos, e o site foi refeito em cima do que a ótica realmente é:
+
+- **É uma loja aberta**, não só hora marcada: segunda a sexta, 9h–11h45 e
+  13h30–18h. Hora marcada virou a opção para quem quer horário só seu.
+- **Os serviços que diferenciam** entraram: polimento de lentes, remoção de
+  antirreflexo, restauração e consertos, baixa visão.
+- **A prova** entrou: nota 5,0 em 129 avaliações no Google, 14 anos de
+  ofício, técnico em óptica AOOB-104-RS.
+- **O logotipo foi redesenhado** a partir do dele (o A em forma de prisma,
+  com o raio branco entrando e o espectro saindo): `pecas/prisma.html` na
+  capa, `pecas/marca.svg` no cabeçalho, `pecas/icone.svg` na aba e
+  `imagens/cartao.png` para link colado no WhatsApp.
+- **Capa em faixa escura** (o par texto/fundo do tema, invertido) e fecho
+  igual no fim da página inicial.
+
+Páginas (12): `/`, `/servicos`, `/polimento` (8 pares de antes e depois),
+`/guia`, `/guia/astigmatismo`, `/guia/ceratocone` (com as simulações de visão
+da fala da SAFIL), `/atendimento`, `/agendar` (formulário que monta a
+mensagem e abre o WhatsApp — sem servidor), `/sobre`, `/contato`,
+`/acessibilidade`, 404.
+
+Verificado: desktop e celular (375 px, sem rolagem lateral), tema sépia e
+azul-noite, formulário de ponta a ponta até o WhatsApp, os nove temas dentro
+do contraste.
+
+**Achado que quase passou:** o app-leitura mudou o tema padrão em outubro (o
+`:root` deixou de ser o sépia). A ferramenta lia o padrão pela posição e
+teria publicado o site em preto e branco. Corrigido lá — ver "Os temas" no
+`CLAUDE.md` do atelie-gerador.
+
+## Falta, com o Bruno
+
+1. **Dar o ok para publicar** a repaginação (ele ainda não leu os textos).
+2. **Revisar os textos — são dele.** Escrevi em primeira pessoa, a partir do
+   que vi no Google, no Instagram e nos panfletos. O que eu NÃO sei e afirmei
+   com cuidado:
+   - `polimento.md`: as quatro perguntas (todo risco sai? e os tratamentos?
+     polir ou trocar? posso mandar foto?). Conferir se é assim que ele
+     responde no balcão. Não citei prazo nem preço.
+   - `servicos.md` e `inicio.md`: "baixa visão" — só sei que consta no perfil
+     do Google; o texto é genérico de propósito. E "adapto lentes novas na
+     armação que você já tem" veio do perfil ("adaptação de lentes de grau em
+     armação nova").
+   - `sobre.md` / `atendimento.md`: troquei "não trabalho com marca" por
+     "critério antes da marca", porque o panfleto mostra os fabricantes de
+     lente (Zeiss, Varilux, Essilor…). Ele confirma o tom.
+   - `atendimento.md`: as 7 etapas e a "análise geométrica" continuam
+     descritas pelo que o nome sugere.
+   - `guia-*.md`: conteúdo técnico conferido, mas a voz é dele. "Eu confiro
+     o eixo de cada lente" é afirmação sobre a prática dele.
+   - Horário de sábado: o Google diz fechado. Confirmar.
+3. **Apontar o domínio no registro.br** (passo a passo abaixo).
+4. **Pôr o site no perfil do Google** — o campo está vazio hoje, e é o ganho
+   mais barato que existe. Só depois do domínio no ar.
+5. **Fotos novas.** As oito de antes e depois são de 2018, 1080 px. Servem,
+   mas fotos novas (lente contra a luz, fundo liso) valem ouro. A capa usa o
+   prisma e dispensa foto.
+
+## O domínio (registro.br)
+
+O DNS do `ateliedeotica.com.br` está no registro.br (`a.auto.dns.br`) e não
+tem nenhum registro ainda. No painel: domínio → DNS → Configurar zona DNS →
+modo avançado → Nova entrada:
+
+| Tipo | Nome | Dados |
+| --- | --- | --- |
+| A | (vazio) | 185.199.108.153 |
+| A | (vazio) | 185.199.109.153 |
+| A | (vazio) | 185.199.110.153 |
+| A | (vazio) | 185.199.111.153 |
+| CNAME | www | brunogreinert2.github.io |
+
+Salvar. Quando `nslookup ateliedeotica.com.br 8.8.8.8` responder com esses
+IPs, fechar com:
+
+```
+gh api -X PUT repos/brunogreinert2/ateliedeotica/pages -f cname=ateliedeotica.com.br
+```
+
+e, alguns minutos depois (o GitHub emite o certificado), ligar o HTTPS:
+
+```
+gh api -X PUT repos/brunogreinert2/ateliedeotica/pages -F https_enforced=true
+```
+
+O domínio NÃO foi configurado no Pages antes do DNS de propósito: faria o
+endereço github.io redirecionar para um domínio que não resolve.
 
 ## Próximos marcos
 
-- **Marco 3** — `/guia/` (cinco primeiros assuntos da seção 9 da proposta) e
-  `/precos` com a tabela explicada. Preciso da tabela real de preços.
-- **Marco 4** — `/armacoes/<slug>` (schema Product, botão consultar) e
-  `/remontagem` com formulário. Formulário em site estático precisa de um
-  serviço (ex.: Formspree) — decidir.
-- **Marco 5** — `/livros` e `/notas/`.
+- **Presença** — site no perfil do Google; conferir a descrição do perfil;
+  postagens do perfil apontando para `/polimento`; Instagram com o prisma
+  novo como foto de perfil (arte em `pecas/icone.svg`).
+- **Medição** — cada página já pode ter a sua frase de WhatsApp (`mensagem:`
+  no cabeçalho do `.md`). `/servicos`, `/polimento` e as duas do guia já têm.
+- **Marco 3 da proposta** — `/precos` com a tabela explicada (precisa da
+  tabela real) e mais assuntos no `/guia/` (a seção 9 da proposta lista 15).
+- **Marco 4** — `/armacoes/<slug>` e `/remontagem`.
+- **Ateliê de Livros** — só depois que a ótica estiver com o domínio no ar e
+  o perfil do Google apontando para ela (`PROPOSTA-duas-frentes.md`, seção 8).
 
-Aceite do Marco 1 ainda não testado: "uma pessoa que nunca te viu marca hora
-pelo celular em menos de dois minutos" — só com WhatsApp preenchido e uma
-pessoa de verdade.
+## Arquivos que não são do site
+
+`SAFIL-2026/` (a fala "Da óptica à filosofia"), `IMG_*.jpg` (as colagens
+originais de antes e depois), `capturas/` (telas para conferência) e
+`cartao/` (a fonte do cartão de compartilhamento) ficam na pasta mas fora da
+publicação. Os três primeiros estão no `.gitignore`.

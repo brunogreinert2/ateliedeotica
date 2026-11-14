@@ -1,95 +1,170 @@
 ---
-titulo: Ótica com hora marcada em Porto Alegre
-titulo_aba: Ateliê de Ótica — ótica com hora marcada em Porto Alegre
-descricao: Um ateliê de ótica, não uma loja. Atendimento com hora marcada, lentes escolhidas pelo que você enxerga e não pela marca, e tudo explicado antes de você decidir.
+titulo: Ótica no Bom Jesus, em Porto Alegre
+titulo_aba: Ateliê de Ótica — óculos de grau, polimento de lentes e restauração em Porto Alegre
+descricao: Ótica no bairro Bom Jesus, em Porto Alegre. Óculos de grau feitos com medida, polimento de lentes, remoção de antirreflexo e restauração de armações. Nota 5,0 em 129 avaliações no Google.
 rota: /
 menu: Início
 nav: nao
 ordem: 0
 ---
 
-::: heroi
+::: faixa-tinta heroi
 ::: heroi-texto
-<p class="chapeu">Ótica com hora marcada · {{cidade}}</p>
+<p class="chapeu">Ótica · {{bairro}} · {{cidade}}</p>
 
 # Óculos feitos com tempo, medida e critério.
 
-Um ateliê de ótica, não uma loja. Você marca uma hora, eu atendo só você, e
-cada escolha — armação, lente, tratamento — vem explicada antes de você
-decidir. Sem pressa de balcão, sem marca como argumento.
+Faço óculos de grau, recupero lentes riscadas e restauro armações que muita
+ótica manda jogar fora. Você fala direto com o técnico — e sai sabendo o que
+está levando.
 
 ::: botoes
 [Agendar pelo WhatsApp](whatsapp:agendar){.botao}
-[Como é o atendimento](/atendimento){.botao-2}
+[Ver os serviços](/servicos){.botao-2}
 :::
 :::
 
-{{figura_lente}}
+{{prisma}}
 :::
 
-## O que muda quando a ótica é um ateliê
+::: prova
+::: prova-item
+<div class="prova-num">{{avaliacoes_nota}}<span class="estrelas" aria-hidden="true">★★★★★</span></div>
+
+**{{avaliacoes_total}} avaliações no Google**, e a nota é {{avaliacoes_nota}}. [Ler o que dizem]({{avaliacoes_link}})
+:::
+
+::: prova-item
+<div class="prova-num">{{anos_oficio}}</div>
+
+**anos de ofício.** {{responsavel}}, técnico em óptica responsável — AOOB-104-RS.
+:::
+:::
+
+## O que eu faço
+
+::: servicos
+::: servico
+### Óculos de grau
+
+Do monofocal ao multifocal. Leio a receita com você, meço no seu rosto e
+escolho a lente pelo que ela faz pela sua visão — não pelo nome.
+:::
+
+::: servico
+### Solar com grau
+
+Óculos de sol com a sua receita, para dirigir e ficar na rua sem trocar de
+óculos nem apertar os olhos.
+:::
+
+::: servico
+### Polimento de lentes
+
+Lente riscada nem sempre é lente perdida. O polimento tira os riscos da
+superfície e devolve a transparência. [Ver antes e depois](/polimento)
+:::
+
+::: servico
+### Remoção de antirreflexo
+
+Antirreflexo manchado, rachado ou descascando atrapalha mais do que ajuda.
+Eu removo a camada estragada e a lente volta a ficar limpa.
+:::
+
+::: servico
+### Restauração e consertos
+
+Armação de estimação, herdada, fora de linha. Antes de alguém dizer que não
+tem conserto, deixe eu olhar.
+:::
+
+::: servico
+### Baixa visão
+
+Atendimento com tempo e paciência para quem enxerga pouco mesmo de óculos.
+Converse comigo sobre o seu caso.
+:::
+:::
+
+[Todos os serviços, em detalhe](/servicos){.botao-2}
+
+## Antes e depois
+
+As fotos são daqui, sem retoque: a mesma lente antes e depois de passar pela
+bancada.
+
+::: galeria
+::: par
+![Óculos de armação preta com as duas lentes cobertas de riscos, contra a luz](/imagens/antes-depois/01-antes.jpg "Antes")
+![O mesmo óculos com as lentes transparentes, depois do polimento](/imagens/antes-depois/01-depois.jpg "Depois")
+:::
+
+::: par
+![Lente solta, fora da armação, com riscos em todas as direções](/imagens/antes-depois/02-antes.jpg "Antes")
+![A mesma lente, lisa e transparente](/imagens/antes-depois/02-depois.jpg "Depois")
+:::
+:::
+
+[Ver mais trabalhos](/polimento){.botao-2}
+
+## Por que ateliê
 
 ::: cartoes
 ::: cartao
-### Critério no lugar da marca
+### Critério antes da marca
 
-Eu não trabalho com grife. Escolho armações e lentes pelo que elas fazem:
-material, charneira, índice, tratamento. E digo por quê — para você entender
-o que está comprando, não só o nome que vem gravado na haste.
+Lente e armação se escolhem pelo que fazem: material, índice, tratamento,
+charneira. Eu explico cada escolha, com a peça na mão, para você decidir
+sabendo.
 :::
 
 ::: cartao
-### Uma hora que é só sua
+### Tempo para medir
 
-Atendimento com hora marcada, em torno de quarenta minutos, sem fila e sem
-vendedor na sua frente. Dá tempo de medir direito, provar com calma e tirar
-todas as dúvidas.
+A centralização das lentes é metade do óculos, e ela se mede no seu rosto,
+com a armação escolhida. Quer um horário só seu? É só marcar.
 :::
 
 ::: cartao
-### O que já vem incluído
+### Conserto antes de troca
 
-Análise geométrica da armação com a sua receita, centralização das lentes
-medida no seu rosto e o kit de óculos reserva. Não é brinde nem pacote:
-é como o trabalho é feito aqui.
+Se a sua lente tem recuperação, eu recupero. Se a sua armação tem conserto,
+eu conserto. Óculos novo é para quando ele é de fato a melhor saída.
 :::
 :::
 
 ## Duas luzes
 
-Há catorze anos eu faço o mesmo trabalho: deixar a luz entrar do jeito certo.
-A primeira é a da lente — a que chega ao seu olho no foco, sem distorção,
-no ponto exato da armação.
+Há {{anos_oficio}} anos eu faço o mesmo trabalho: deixar a luz entrar do
+jeito certo. A primeira é a da lente — a que chega ao seu olho no foco, sem
+distorção, no ponto exato da armação.
 
-A segunda é a de entender. O setor ótico vive de opacidade: preço escondido,
-nome de lente que não diz nada, "tratamento premium" que ninguém explica.
-Aqui é o contrário. Você sai sabendo o que é índice de refração, por que a
-sua lente tem a espessura que tem e o que o antirreflexo faz — e o que ele
-não faz.
+A segunda é a de entender. O setor ótico vive de opacidade: nome de lente que
+não diz nada, “tratamento premium” que ninguém explica. Aqui é o contrário.
+Você sai sabendo por que a sua lente tem a espessura que tem e o que o
+antirreflexo faz — e o que ele não faz.
 
 ::: citacao
 Quem entende o que está usando cuida melhor, escolhe melhor e volta porque
 quer, não porque foi convencido.
 :::
 
-## Como funciona
+Por isso este site também ensina. Comece por aqui:
+[astigmatismo, o borrão que tem direção](/guia/astigmatismo), e
+[ceratocone, a mesma letra duas vezes](/guia/ceratocone).
 
-::: passos
-1. **Você manda uma mensagem.** Pelo WhatsApp, dizendo o melhor dia. Se
-   tiver a receita à mão, já pode mandar uma foto.
-2. **Marcamos o horário.** Um horário só seu, confirmado por mensagem.
-3. **Você vem ao ateliê.** Com a receita e o óculos que usa hoje. O resto
-   é comigo.
-:::
+::: faixa-tinta fecho
+## Venha ao ateliê
 
-::: chamada
-## Vamos marcar?
+**{{horarios}}.**
+{{endereco}}, {{cidade}}. {{referencia}}.
 
-O atendimento é com hora marcada. Mande uma mensagem e combinamos o melhor
-horário para você.
+Pode chegar no horário da loja. Se preferir não esperar, marque um horário e
+o atendimento é só seu.
 
 ::: botoes
 [Agendar pelo WhatsApp](whatsapp:agendar){.botao}
-[O que levar no dia](/agendar#o-que-levar){.botao-2}
+[Como chegar](/contato){.botao-2}
 :::
 :::

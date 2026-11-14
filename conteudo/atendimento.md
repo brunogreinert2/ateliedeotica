@@ -1,18 +1,22 @@
 ---
 titulo: O atendimento
-descricao: O que acontece nos quarenta minutos de atendimento no Ateliê de Ótica — da conversa à entrega, passo a passo, incluindo análise geométrica, centralização e kit reserva.
+descricao: O que acontece no atendimento para fazer óculos novos no Ateliê de Ótica — da conversa à entrega, passo a passo, incluindo análise geométrica, centralização e kit reserva.
 rota: /atendimento
 menu: Atendimento
-ordem: 1
+nav: nao
+largura: leitura
+ordem: 6
 ---
 
 <p class="chapeu">Os quarenta minutos</p>
 
 # O que acontece no atendimento
 
-Óculos bom não nasce no balcão, nasce na medida. Por isso o atendimento é com
-hora marcada e dura em torno de quarenta minutos: é o tempo de fazer cada
-etapa direito, e de você acompanhar todas elas.
+Óculos bom não nasce no balcão, nasce na medida. Fazer óculos novos leva em
+torno de quarenta minutos: é o tempo de fazer cada etapa direito, e de você
+acompanhar todas elas. Com hora marcada, esse tempo é só seu.
+
+{{figura_lente}}
 
 ## Passo a passo
 
@@ -67,10 +71,10 @@ restaurar, e ele volta a ser um reserva de verdade — de graça.
 :::
 :::
 
-## Por que não trabalho com marca
+## Critério antes da marca
 
 Marca é o nome que vai gravado na haste. O que faz um óculos durar e
-funcionar é outra coisa: a qualidade do acetato, a charneira que aguenta
+funcionar é outra coisa: a construção da armação, a charneira que aguenta
 abrir e fechar mil vezes, a lente com o índice certo para a sua receita, o
 tratamento que realmente funciona.
 

@@ -1,0 +1,32 @@
+<form class="formulario" id="form-agendar" data-whatsapp="{{whatsapp}}" novalidate>
+  <p class="campo">
+    <label for="ag-nome">Seu nome</label>
+    <input id="ag-nome" name="nome" type="text" autocomplete="given-name" required>
+    <span class="campo-erro" id="ag-nome-erro" hidden>Falta o seu nome, para eu saber com quem estou falando.</span>
+  </p>
+  <fieldset class="campo">
+    <legend>O que você precisa?</legend>
+    <label class="escolha"><input type="radio" name="assunto" value="fazer óculos novos" checked> Fazer óculos novos</label>
+    <label class="escolha"><input type="radio" name="assunto" value="polir ou recuperar as lentes do meu óculos"> Polir ou recuperar lentes</label>
+    <label class="escolha"><input type="radio" name="assunto" value="consertar ou restaurar uma armação"> Consertar ou restaurar uma armação</label>
+    <label class="escolha"><input type="radio" name="assunto" value="tirar uma dúvida"> Tirar uma dúvida</label>
+  </fieldset>
+  <p class="campo">
+    <label for="ag-dia">Que dia fica bom para você?</label>
+    <input id="ag-dia" name="dia" type="text" placeholder="ex.: quinta ou sexta desta semana">
+  </p>
+  <fieldset class="campo">
+    <legend>Melhor período</legend>
+    <label class="escolha"><input type="radio" name="periodo" value="de manhã"> Manhã, das 9h às 11h45</label>
+    <label class="escolha"><input type="radio" name="periodo" value="à tarde"> Tarde, das 13h30 às 18h</label>
+    <label class="escolha"><input type="radio" name="periodo" value="em qualquer período" checked> Tanto faz</label>
+  </fieldset>
+  <p class="campo">
+    <label for="ag-obs">Quer contar mais alguma coisa? <span class="opcional">(opcional)</span></label>
+    <textarea id="ag-obs" name="obs" rows="3"></textarea>
+  </p>
+  <p class="botoes"><button class="botao" type="submit">Enviar pelo WhatsApp</button></p>
+  <p class="miudo">Ao enviar, o seu WhatsApp abre com a mensagem pronta — você confere e manda.
+  Nada do que você escreve aqui fica guardado neste site.</p>
+</form>
+<noscript><p>O formulário precisa de JavaScript. Sem ele, o botão “Agendar pelo WhatsApp” acima faz o mesmo caminho.</p></noscript>

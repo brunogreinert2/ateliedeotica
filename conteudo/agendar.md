@@ -1,56 +1,57 @@
 ---
 titulo: Agendar um horário
-descricao: Como marcar um horário no Ateliê de Ótica pelo WhatsApp, quanto tempo dura o atendimento e o que levar no dia.
+descricao: Marque um horário no Ateliê de Ótica, em Porto Alegre, pelo site ou pelo WhatsApp. Loja aberta de segunda a sexta; com hora marcada o atendimento é só seu.
 rota: /agendar
 menu: Agendar
 nav: nao
-ordem: 2
+largura: leitura
+ordem: 7
 ---
 
 <p class="chapeu">Hora marcada</p>
 
 # Agendar um horário
 
-O ateliê atende com hora marcada. É assim que eu consigo dar a cada pessoa o
-tempo que um óculos bem feito pede — e é assim que você não espera ninguém.
+A loja fica aberta de segunda a sexta e você pode simplesmente chegar. Mas se
+quiser um horário só seu — sem esperar e com tempo para medir, provar e
+perguntar — é só marcar.
+
+## Marque por aqui
+
+Preencha e toque em enviar: o seu WhatsApp abre com a mensagem pronta, e eu
+respondo confirmando o horário.
+
+{{formulario_agendar}}
+
+Prefere falar direto?
 
 ::: botoes
-[Agendar pelo WhatsApp](whatsapp:agendar){.botao}
+[Abrir o WhatsApp](whatsapp:agendar){.botao-2}
 :::
 
-## Como funciona
-
-::: passos
-1. **Mande uma mensagem pelo WhatsApp.** O botão acima já abre a conversa
-   com a mensagem escrita. Diga os dias e turnos que ficam bons para você.
-2. **Receba a confirmação.** Eu respondo com o horário marcado e o endereço.
-3. **Venha ao ateliê.** No dia, com o que está na lista abaixo.
-:::
-
-Prefere e-mail? Escreva para {{email}}.
+Ou escreva para {{email}}.
 
 ## Quanto tempo leva
 
-Em torno de **quarenta minutos**. Multifocal, receitas mais altas ou quem
-quer comparar muitas armações podem levar um pouco mais — sem problema, o
-horário é seu.
+Para fazer óculos novos, reserve em torno de **quarenta minutos**.
+Multifocal, receita mais alta ou vontade de comparar muitas armações podem
+levar um pouco mais — sem problema, o horário é seu.
 
-O óculos fica pronto depois, no prazo que eu informo no atendimento, conforme
-a lente escolhida.
+Avaliar uma lente para polimento ou uma armação para conserto é rápido, e
+nem precisa marcar.
 
 ## O que levar {#o-que-levar}
 
-- **A sua receita**, de preferência com menos de um ano.
+- **A sua receita**, de preferência recente.
 - **O óculos que você usa hoje**, se tiver — ele conta muito sobre o que
   funcionou e o que não funcionou.
-- **Óculos antigos parados na gaveta**, se quiser o kit reserva.
+- **Óculos antigos parados na gaveta**: podem virar o seu reserva.
 - **As suas dúvidas.** Anote antes, se preferir. Nenhuma é boba.
 
 ## Horários e endereço
 
-{{horarios}}
+**{{horarios}}.**
 
-{{endereco}} — {{cidade}}/{{uf}}
+{{endereco}} — {{cidade}}/{{uf}}. {{referencia}}.
 
-O endereço completo e o jeito de chegar vão junto na confirmação do horário.
-Ver também a página de [contato](/contato).
+{{mapa}} · [Mais formas de contato](/contato)

@@ -3,7 +3,9 @@ titulo: Como este site foi feito
 descricao: A especificação tipográfica e de acessibilidade do site do Ateliê de Ótica — fontes, corpo, entrelinha, nove temas de alto contraste e as medições de contraste de cada um.
 rota: /acessibilidade
 menu: Acessibilidade
-ordem: 5
+nav: nao
+largura: leitura
+ordem: 10
 ---
 
 <p class="chapeu">Colofão</p>

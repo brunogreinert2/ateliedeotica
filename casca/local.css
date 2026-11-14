@@ -1,11 +1,43 @@
 /* =====================================================================
-   Só do Ateliê de Ótica: o desenho dos raios atravessando a lente.
+   Só do Ateliê de Ótica.
    A ferramenta (atelie-gerador) não sabe que isto existe — ela só cola
    este arquivo no fim do estilo.css quando ele está aqui.
    ===================================================================== */
 
-.figura-lente{margin:0;padding:1.5rem 1.25rem 1rem;background:var(--color-surface);
-  border:1px solid var(--color-border);border-radius:var(--app-raio)}
+/* ----- O prisma: o A do Ateliê, com a luz entrando e as cores saindo.
+   Traço e raio usam currentColor: seguem o tema, dentro ou fora da faixa
+   escura. As seis cores do espectro são desenho, não sinal — nenhuma
+   informação do site depende delas. ----- */
+.prisma{margin:0}
+.prisma svg{display:block;width:100%;height:auto;overflow:visible}
+.prisma-a{fill:none;stroke:currentColor;stroke-width:3;stroke-linejoin:round}
+.prisma-raio{stroke:currentColor;stroke-width:3;stroke-linecap:round}
+.prisma figcaption{font-family:var(--fonte-titulo);font-style:italic;font-size:1rem;
+  text-align:center;margin-top:.8rem;line-height:1.4}
+
+@media (prefers-reduced-motion:no-preference){
+  .js .prisma-raio{stroke-dasharray:210;stroke-dashoffset:210;
+    animation:prisma-tracar 1s cubic-bezier(.3,.6,.2,1) .2s forwards}
+  .js .prisma-leque{opacity:0;animation:prisma-surgir .7s ease 1.05s forwards}
+  .js .prisma-cores polygon{opacity:0;transform-origin:367px 216px;
+    animation:prisma-abrir .8s cubic-bezier(.2,.7,.2,1) forwards}
+  .js .prisma-cores polygon:nth-child(1){animation-delay:1.45s}
+  .js .prisma-cores polygon:nth-child(2){animation-delay:1.53s}
+  .js .prisma-cores polygon:nth-child(3){animation-delay:1.61s}
+  .js .prisma-cores polygon:nth-child(4){animation-delay:1.69s}
+  .js .prisma-cores polygon:nth-child(5){animation-delay:1.77s}
+  .js .prisma-cores polygon:nth-child(6){animation-delay:1.85s}
+}
+@keyframes prisma-tracar{to{stroke-dashoffset:0}}
+@keyframes prisma-surgir{to{opacity:1}}
+@keyframes prisma-abrir{from{opacity:0;transform:scaleX(.2)}to{opacity:1;transform:none}}
+
+/* ----- O desenho da marca no cabeçalho ----- */
+.marca-desenho{width:2.1em;height:auto;flex:none}
+
+/* ----- A lente convergente (página do atendimento) ----- */
+.figura-lente{margin:2rem 0;padding:1.5rem 1.25rem 1rem;background:var(--color-surface);
+  border:1px solid var(--color-border);border-radius:var(--app-raio);max-width:34rem}
 .figura-lente svg{display:block;width:100%;height:auto}
 .figura-lente figcaption{font-family:var(--fonte-titulo);font-style:italic;
   font-size:.95rem;color:var(--color-muted);text-align:center;margin-top:.6rem;line-height:1.4}
@@ -17,14 +49,8 @@
 .figura-lente .foco{fill:var(--color-accent)}
 .figura-lente .rotulo-svg{fill:var(--color-text);font-family:var(--fonte-titulo);font-style:italic;font-size:22px}
 .figura-lente .rotulo-miudo{fill:var(--color-muted);font-family:var(--fonte-texto);font-size:13px;letter-spacing:.08em}
-@media (prefers-reduced-motion:no-preference){
-  .js .figura-lente .raio{stroke-dasharray:640;stroke-dashoffset:640;
-    animation:acender 1.8s cubic-bezier(.3,.6,.2,1) forwards}
-  .js .figura-lente .raio:nth-of-type(2){animation-delay:.12s}
-  .js .figura-lente .raio:nth-of-type(3){animation-delay:.24s}
-  .js .figura-lente .raio:nth-of-type(4){animation-delay:.36s}
-  .js .figura-lente .raio:nth-of-type(5){animation-delay:.48s}
-  .js .figura-lente .foco{opacity:0;animation:surgir .6s 1.6s forwards}
-}
-@keyframes acender{to{stroke-dashoffset:0}}
-@keyframes surgir{to{opacity:1}}
+
+/* ----- As simulações de visão do guia: são imagens de texto sobre papel
+   claro, então levam moldura para não boiar nos temas escuros ----- */
+.simulacao figure{margin:0 0 1.4rem;max-width:44rem}
+.simulacao img{border:1px solid var(--color-borda-ui);border-radius:.3rem;background:#e9e2d3}

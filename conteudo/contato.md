@@ -1,9 +1,9 @@
 ---
 titulo: Contato
-descricao: Endereço, WhatsApp, e-mail e horários do Ateliê de Ótica em Porto Alegre. Atendimento com hora marcada.
+descricao: Endereço, WhatsApp, e-mail e horários do Ateliê de Ótica — Rua Bom Jesus, 178, bairro Bom Jesus, Porto Alegre. De segunda a sexta, das 9h às 11h45 e das 13h30 às 18h.
 rota: /contato
 menu: Contato
-ordem: 4
+ordem: 9
 ---
 
 <p class="chapeu">Onde e quando</p>
@@ -15,9 +15,28 @@ tem robô do outro lado.
 
 ::: botoes
 [Conversar pelo WhatsApp](whatsapp:agendar){.botao}
+[Agendar um horário](/agendar){.botao-2}
 :::
 
 ::: fichas
+::: ficha
+### Endereço
+
+{{endereco}}<br>{{cidade}}/{{uf}} · {{cep}}
+
+{{referencia}}.
+
+{{mapa}}
+:::
+
+::: ficha
+### Horários
+
+{{horarios}}.
+
+Pode chegar direto. Com hora marcada, o atendimento é só seu.
+:::
+
 ::: ficha
 ### WhatsApp
 
@@ -31,30 +50,20 @@ tem robô do outro lado.
 :::
 
 ::: ficha
-### Endereço
-
-{{endereco}}<br>{{cidade}}/{{uf}} {{cep}}
-
-{{mapa}}
-:::
-
-::: ficha
-### Horários
-
-{{horarios}}
-
-O horário é combinado por mensagem, no que servir para você.
-:::
-
-::: ficha
 ### Instagram
 
 {{instagram}}
 :::
+
+::: ficha
+### Avaliações
+
+Nota {{avaliacoes_nota}} em {{avaliacoes_total}} avaliações no Google.
+
+[Ler as avaliações]({{avaliacoes_link}})
+:::
 :::
 
-## Antes de vir
+## Quem atende
 
-O atendimento é com hora marcada, para que o horário seja só seu. Se você
-chegar sem avisar, pode ser que eu esteja no meio de outro atendimento. Veja
-[como agendar](/agendar) e [o que levar no dia](/agendar#o-que-levar).
+{{responsavel}}, {{credencial}}. [Conheça o ateliê](/sobre)
