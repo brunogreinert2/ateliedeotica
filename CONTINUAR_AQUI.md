@@ -129,6 +129,37 @@ gh api -X PUT repos/brunogreinert2/ateliedeotica/pages -F https_enforced=true
 O domínio NÃO foi configurado no Pages antes do DNS de propósito: faria o
 endereço github.io redirecionar para um domínio que não resolve.
 
+## A virada: fonte de informação, não vitrine (Bruno, 2026-11-15)
+
+O site deixa de ser só o de um estabelecimento e vira uma fonte de
+informação em óptica e saúde visual. Pauta que o Bruno ditou, na ordem em
+que falou (a ordem de fazer é dele):
+
+1. **Teorema de Minkwitz e a verdade das progressivas.** Contra a promessa
+   de "campo visual gigante": a adição deforma a superfície em volta como
+   uma massa deforma o espaço-tempo — astigmatismo indesejado nas laterais,
+   que cresce o DOBRO do ritmo em que a potência muda ao longo do corredor.
+   Figura: o mapa da lente (corredor, zonas laterais) e o corredor curto ×
+   longo. Mensagem: ninguém nasceu com multifocal no rosto; adaptação não é
+   o "normal", é um acordo.
+2. **Astigmatismos compostos e mistos** — miópico simples/composto,
+   hipermetrópico simples/composto, misto. Figura: as duas linhas focais
+   (conoide de Sturm) em relação à retina, uma por tipo.
+3. **Mais figuras das ametropias:** olho míope e hipermétrope (foco antes
+   e depois da retina, a lente trazendo de volta), presbiopia, o prisma
+   desviando (centralização).
+4. **Biblioteca:** artigos, livros e textos sobre saúde visual.
+5. **Ferramentas para imprimir e testar:** optotipos para impressão
+   (escala conferida na impressão: a letra tem tamanho físico certo ou o
+   teste mente), teste de cores.
+   CUIDADO: as pranchas de Ishihara são obra protegida (Kanehara) — não
+   copiar. Dá para desenhar pranchas PRÓPRIAS no mesmo princípio
+   (pseudoisocromáticas), sempre como demonstração, nunca como diagnóstico.
+   E lembrar: o próprio Bruno tem protanomalia — ele é o melhor revisor.
+
+Tudo segue a regra das figuras (CLAUDE.md, "As figuras animadas"): real é
+traço cheio, virtual é tracejado. E o guia explica, não examina.
+
 ## Próximos marcos
 
 - **Presença** — site no perfil do Google; conferir a descrição do perfil;
