@@ -57,7 +57,7 @@ estão documentados no `CLAUDE.md` da ferramenta — aqui não se duplica.
 O símbolo é do Bruno: um **A** que é um prisma, com um raio de luz branca
 entrando pela esquerda e o espectro saindo pela direita. O desenho novo
 mantém a ideia e a geometria e limpa a execução. Traço e raio usam
-`currentColor` (seguem o tema); as seis cores do espectro são fixas e são
+`currentColor` (seguem o tema); as sete cores do espectro (com o anil) são fixas e são
 **desenho, não sinal** — nenhuma informação do site depende delas. A
 geometria é a mesma nos quatro lugares (capa, cabeçalho, ícone, cartão):
 mudou num, muda nos quatro.

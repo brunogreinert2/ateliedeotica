@@ -2,6 +2,6 @@
 <rect width="64" height="64" rx="13" fill="#2b2620"/>
 <g transform="translate(5 10) scale(1.25)">
 <g fill="none" stroke="#faf7f2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M0 19 L10.5 17"/><path d="M4 29 L18 3 L32 29 L26 29 L23.3 24 L12.7 24 L10 29 Z"/></g>
-<polygon fill="#e0483c" points="25,16 44,18.5 44,20 25.36,16.67"/><polygon fill="#ee8b2e" points="25.36,16.67 44,20 44,21.5 25.72,17.33"/><polygon fill="#f2cd3c" points="25.72,17.33 44,21.5 44,23 26.07,18"/><polygon fill="#5ab46a" points="26.07,18 44,23 44,24.5 26.43,18.67"/><polygon fill="#4290d8" points="26.43,18.67 44,24.5 44,26 26.79,19.33"/><polygon fill="#7d62c6" points="26.79,19.33 44,26 44,27.5 27.15,20"/>
+<polygon fill="#e0483c" points="25,16 44,18.5 44,19.79 25.31,16.57"/><polygon fill="#ee8b2e" points="25.31,16.57 44,19.79 44,21.07 25.61,17.14"/><polygon fill="#f2cd3c" points="25.61,17.14 44,21.07 44,22.36 25.92,17.71"/><polygon fill="#5ab46a" points="25.92,17.71 44,22.36 44,23.64 26.23,18.29"/><polygon fill="#4290d8" points="26.23,18.29 44,23.64 44,24.93 26.54,18.86"/><polygon fill="#4b54b8" points="26.54,18.86 44,24.93 44,26.21 26.84,19.43"/><polygon fill="#8a5cc8" points="26.84,19.43 44,26.21 44,27.5 27.15,20"/>
 </g>
 </svg>

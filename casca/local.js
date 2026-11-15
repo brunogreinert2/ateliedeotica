@@ -1,3 +1,31 @@
+/* Só do Ateliê de Ótica: as figuras animadas (o prisma e a lente).
+   Começam quando entram na tela e recomeçam a cada toque, clique, Enter ou
+   Espaço. Sem JavaScript, ou com "reduzir movimento", ficam prontas. */
+(function () {
+  'use strict';
+  var figuras = document.querySelectorAll('.prisma, .figura-lente');
+  if (!figuras.length) return;
+  function tocar(f) {
+    f.classList.remove('em-cena');
+    void f.getBoundingClientRect();   // força o navegador a esquecer a animação
+    f.classList.add('em-cena');
+  }
+  var olho = 'IntersectionObserver' in window ? new IntersectionObserver(function (vistas) {
+    vistas.forEach(function (v) {
+      if (v.isIntersecting) { tocar(v.target); olho.unobserve(v.target); }
+    });
+  }, { threshold: 0.4 }) : null;
+  Array.prototype.forEach.call(figuras, function (f) {
+    f.setAttribute('tabindex', '0');
+    f.setAttribute('aria-label', 'Animação: toque para ver de novo');
+    f.addEventListener('click', function () { tocar(f); });
+    f.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tocar(f); }
+    });
+    if (olho) olho.observe(f); else tocar(f);
+  });
+})();
+
 /* Só do Ateliê de Ótica: o formulário de agendamento.
    Não existe servidor. O formulário monta uma mensagem e abre o WhatsApp de
    quem preencheu, com ela pronta — a pessoa confere e manda. Nada é guardado

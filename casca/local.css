@@ -6,7 +6,7 @@
 
 /* ----- O prisma: o A do Ateliê, com a luz entrando e as cores saindo.
    Traço e raio usam currentColor: seguem o tema, dentro ou fora da faixa
-   escura. As seis cores do espectro são desenho, não sinal — nenhuma
+   escura. As sete cores do espectro são desenho, não sinal — nenhuma
    informação do site depende delas. ----- */
 .prisma{margin:0}
 .prisma svg{display:block;width:100%;height:auto;overflow:visible}
@@ -15,19 +15,39 @@
 .prisma figcaption{font-family:var(--fonte-titulo);font-style:italic;font-size:1rem;
   text-align:center;margin-top:calc(var(--m) * .8);line-height:1.4}
 
+/* A animação começa quando a figura ENTRA NA TELA (classe .em-cena, posta
+   pelo local.js) e recomeça a cada toque ou Enter/Espaço — bonita demais
+   para ser vista uma vez só (Bruno, 2026-11-15). Sem JavaScript, ou com
+   "reduzir movimento", a figura aparece pronta e parada. */
+.js :is(.prisma,.figura-lente)[tabindex]{cursor:pointer}
 @media (prefers-reduced-motion:no-preference){
-  .js .prisma-raio{stroke-dasharray:210;stroke-dashoffset:210;
-    animation:prisma-tracar 1s cubic-bezier(.3,.6,.2,1) .2s forwards}
-  .js .prisma-leque{opacity:0;animation:prisma-surgir .7s ease 1.05s forwards}
-  .js .prisma-cores polygon{opacity:0;transform-origin:367px 216px;
-    animation:prisma-abrir .8s cubic-bezier(.2,.7,.2,1) forwards}
-  .js .prisma-cores polygon:nth-child(1){animation-delay:1.45s}
-  .js .prisma-cores polygon:nth-child(2){animation-delay:1.53s}
-  .js .prisma-cores polygon:nth-child(3){animation-delay:1.61s}
-  .js .prisma-cores polygon:nth-child(4){animation-delay:1.69s}
-  .js .prisma-cores polygon:nth-child(5){animation-delay:1.77s}
-  .js .prisma-cores polygon:nth-child(6){animation-delay:1.85s}
+  .js .prisma-raio{stroke-dasharray:210;stroke-dashoffset:210}
+  .js .prisma-leque,.js .prisma-cores polygon{opacity:0}
+  .js .em-cena .prisma-raio{animation:prisma-tracar 1s cubic-bezier(.3,.6,.2,1) .2s forwards}
+  .js .em-cena .prisma-leque{animation:prisma-surgir .7s ease 1.05s forwards}
+  .js .prisma-cores polygon{transform-origin:367px 216px}
+  .js .em-cena .prisma-cores polygon{animation:prisma-abrir .8s cubic-bezier(.2,.7,.2,1) forwards}
+  .js .em-cena .prisma-cores polygon:nth-child(1){animation-delay:1.45s}
+  .js .em-cena .prisma-cores polygon:nth-child(2){animation-delay:1.52s}
+  .js .em-cena .prisma-cores polygon:nth-child(3){animation-delay:1.59s}
+  .js .em-cena .prisma-cores polygon:nth-child(4){animation-delay:1.66s}
+  .js .em-cena .prisma-cores polygon:nth-child(5){animation-delay:1.73s}
+  .js .em-cena .prisma-cores polygon:nth-child(6){animation-delay:1.80s}
+  .js .em-cena .prisma-cores polygon:nth-child(7){animation-delay:1.87s}
+
+  /* A lente: os raios correm até a lente e dobram para o foco; o foco
+     acende; depois a luz segue além dele. */
+  .js .figura-lente .raio,.js .figura-lente .alem path{stroke-dasharray:1;stroke-dashoffset:1}
+  .js .figura-lente .foco{opacity:0}
+  .js .figura-lente .alem{opacity:.45}
+  .js .figura-lente.em-cena .raio{animation:prisma-tracar 1.6s cubic-bezier(.4,.1,.3,1) .2s forwards}
+  .js .figura-lente.em-cena .raio:nth-child(2),.js .figura-lente.em-cena .raio:nth-child(4){animation-delay:.3s}
+  .js .figura-lente.em-cena .raio:nth-child(3){animation-delay:.4s}
+  .js .figura-lente.em-cena .foco{transform-box:fill-box;transform-origin:center;
+    animation:lente-acender .7s ease 1.7s forwards}
+  .js .figura-lente.em-cena .alem path{animation:prisma-tracar .8s ease-out 2.1s forwards}
 }
+@keyframes lente-acender{0%{opacity:0;transform:scale(.2)}60%{opacity:1;transform:scale(1.9)}100%{opacity:1;transform:none}}
 @keyframes prisma-tracar{to{stroke-dashoffset:0}}
 @keyframes prisma-surgir{to{opacity:1}}
 @keyframes prisma-abrir{from{opacity:0;transform:scaleX(.2)}to{opacity:1;transform:none}}
