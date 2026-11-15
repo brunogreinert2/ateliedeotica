@@ -49,6 +49,8 @@ perto quanto o longe podem ficar borrados**.
 Na forma habitual de escrever a receita, a hipermetropia aparece no campo
 **esférico**, com sinal **positivo**, como **+1,50** ou **+4,00**.
 
+{{figura_lente}}
+
 O sinal positivo não significa automaticamente “óculos de leitura”. Uma
 criança ou um adulto jovem pode precisar de uma lente positiva para corrigir
 hipermetropia, conforme a prescrição.

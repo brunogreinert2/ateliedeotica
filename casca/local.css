@@ -47,6 +47,15 @@
     animation:lente-acender .7s ease 1.7s forwards}
   .js .figura-lente.em-cena .alem path{animation:prisma-tracar .8s ease-out 2.1s forwards}
 }
+/* A lente negativa: o foco é VIRTUAL — fica atrás da lente, onde a luz não
+   passa. Por isso é um anel, não um ponto cheio, e as linhas que levam até
+   ele são tracejadas: o desenho diz "parece vir daqui", não "vem daqui". */
+.figura-lente .virtual path{fill:none;stroke:var(--color-accent);stroke-width:1.2;stroke-dasharray:3 6;opacity:.6}
+.figura-lente .foco.foco-virtual{fill:var(--color-surface);stroke:var(--color-accent);stroke-width:2}
+@media (prefers-reduced-motion:no-preference){
+  .js .figura-lente .virtual{opacity:0}
+  .js .figura-lente.em-cena .virtual{animation:prisma-surgir .9s ease 1.9s forwards}
+}
 @keyframes lente-acender{0%{opacity:0;transform:scale(.2)}60%{opacity:1;transform:scale(1.9)}100%{opacity:1;transform:none}}
 @keyframes prisma-tracar{to{stroke-dashoffset:0}}
 @keyframes prisma-surgir{to{opacity:1}}

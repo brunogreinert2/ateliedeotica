@@ -41,6 +41,7 @@ Preview: config `ateliedeotica` no `C:\Claude\.claude\launch.json`, porta 4187
 | `pecas/marca.svg` | o mesmo desenho, pequeno, ao lado do nome no cabeçalho |
 | `pecas/icone.svg` | o ícone da aba |
 | `pecas/figura-lente.html` | a lente convergente (`{{figura_lente}}`) |
+| `pecas/figura-lente-negativa.html` | a lente divergente, com foco virtual (`{{figura_lente_negativa}}`) |
 | `pecas/formulario-agendar.html` | o formulário de `/agendar` (`{{formulario_agendar}}`) |
 | `casca/local.css`, `casca/local.js` | CSS e JS só desta casa (prisma, lente, simulações; envio do formulário) |
 | `imagens/antes-depois/` | pares `NN-antes.jpg` / `NN-depois.jpg`, 800×400 |
@@ -74,6 +75,15 @@ Duas fotos da mesma lente, mesmo enquadramento, proporção 2:1 (800×400).
 Salvar como `imagens/antes-depois/09-antes.jpg` e `09-depois.jpg` e
 acrescentar um bloco `::: par` em `conteudo/polimento.md`, com texto
 alternativo que descreva o que se vê.
+
+## As figuras animadas
+
+Toda figura com a classe `figura-lente` (ou `prisma`) anima quando entra na
+tela e repete ao toque — o `local.js` cuida disso sozinho. Figura nova de
+óptica: copiar uma das lentes, manter a classe `figura-lente`, pôr
+`pathLength="1"` nos `.raio`. O que é real é traço cheio; o que é virtual
+(prolongamento, foco virtual) é tracejado e vazado — o desenho não pode
+dizer que a luz passa onde ela não passa.
 
 ## Regras que não se rediscutem
 

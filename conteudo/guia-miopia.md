@@ -48,6 +48,8 @@ e a postura desconfortáveis.
 Na forma habitual de escrever a receita, a miopia aparece no campo
 **esférico**, com sinal **negativo**, como **−1,50** ou **−4,00**.
 
+{{figura_lente_negativa}}
+
 O número indica a potência da lente, em dioptrias — o que chamamos de grau.
 Ele não é uma porcentagem de visão: −4,00 não significa “40% de visão”.
 
