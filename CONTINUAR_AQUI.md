@@ -64,9 +64,12 @@ teria publicado o site em preto e branco. Corrigido lá — ver "Os temas" no
 Φ · marca · menu · A− A+ Tema · Agendar · Ξ. Mudança na ferramenta
 (`atelie-gerador`, commits c85eb7b e 13bc9a0 — o segundo deu à barra as
 medidas do app-leitura e a deixou fixa com o A+); detalhes em "Uma barra só" no CLAUDE.md
-de lá. Conferido em 320 a 1440 px. Os três `guia-*.md` novos (miopia,
-hipermetropia, presbiopia) estão soltos no disco, sem commit — não são desta
-sessão.
+de lá. Conferido em 320 a 1440 px. Painéis Φ e Ξ: a lista segue o A+ (commit 0fd2e07
+na ferramenta). Os três `guia-*.md` novos (miopia, hipermetropia,
+presbiopia) foram escritos pelo Bruno com o GPT; entraram na ordem (guia
+4–8, o resto renumerado) e ganharam cartão no `/guia` (08dd39e). O texto
+deles e o resumo dos cartões **ainda não foram revisados** — pendência
+junto com os outros textos.
 
 ## Falta, com o Bruno
 
