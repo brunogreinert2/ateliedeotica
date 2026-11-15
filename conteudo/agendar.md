@@ -5,7 +5,7 @@ rota: /agendar
 menu: Agendar
 nav: nao
 largura: leitura
-ordem: 10
+ordem: 11
 ---
 
 <p class="chapeu">Hora marcada</p>

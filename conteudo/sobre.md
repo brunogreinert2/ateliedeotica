@@ -4,7 +4,7 @@ descricao: Bruno Greinert, técnico em óptica há catorze anos, protanômalo, e
 rota: /sobre
 menu: Sobre
 largura: leitura
-ordem: 11
+ordem: 12
 ---
 
 <p class="chapeu">Quem atende</p>

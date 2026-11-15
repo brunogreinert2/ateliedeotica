@@ -1,7 +1,7 @@
 ---
 titulo: Guia
 titulo_aba: Guia de óptica — Ateliê de Ótica
-descricao: Guia do Ateliê de Ótica — o que quase ninguém no setor explica, em linguagem direta. Miopia, hipermetropia, astigmatismo, presbiopia, ceratocone e o que realmente ajuda a ler.
+descricao: Guia do Ateliê de Ótica — o que quase ninguém no setor explica, em linguagem direta. Miopia, hipermetropia, astigmatismo, presbiopia, ceratocone, lentes progressivas e o que realmente ajuda a ler.
 rota: /guia
 menu: Guia
 largura: leitura
@@ -51,6 +51,15 @@ Por que a gente afasta o texto para ler, o que é a adição na receita e como
 a distância de trabalho orienta a escolha dos óculos para perto.
 
 [Ler sobre presbiopia](/guia/presbiopia)
+:::
+
+::: cartao
+### Progressivas
+
+Por que toda progressiva distorce nas laterais, o que diz o teorema de
+Minkwitz e o que dá para escolher de verdade — sem promessa de campo gigante.
+
+[Ler sobre progressivas](/guia/progressivas)
 :::
 
 ::: cartao

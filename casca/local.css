@@ -83,3 +83,22 @@
    claro, então levam moldura para não boiar nos temas escuros ----- */
 .simulacao figure{margin:0 0 calc(var(--m) * 1.4);max-width:44rem}
 .simulacao img{border:1px solid var(--color-borda-ui);border-radius:.3rem;background:#e9e2d3}
+
+/* ----- A progressiva (teorema de Minkwitz): o astigmatismo indesejado em
+   faixas que escurecem — a quantidade está no ESCURO e na ordem, nunca só
+   na cor; a legenda dá os valores. ----- */
+.figura-progressiva{max-width:40rem}
+.figura-progressiva .nivel{fill:var(--color-accent);fill-opacity:.17}
+.figura-progressiva .aro{fill:none;stroke:var(--color-text);stroke-width:1.6}
+.figura-progressiva .corredor{fill:none;stroke:var(--color-text);stroke-width:2;stroke-dasharray:5 5;stroke-linecap:round}
+.figura-progressiva .rotulo-lente{fill:var(--color-text);font-family:var(--fonte-titulo);font-style:italic;font-size:20px}
+@media (prefers-reduced-motion:no-preference){
+  .js .figura-progressiva .nivel{opacity:0}
+  .js .figura-progressiva.em-cena .nivel{animation:prisma-surgir .7s ease forwards}
+  .js .figura-progressiva.em-cena .nivel-1{animation-delay:.6s}
+  .js .figura-progressiva.em-cena .nivel-2{animation-delay:1.1s}
+  .js .figura-progressiva.em-cena .nivel-3{animation-delay:1.6s}
+  .js .figura-progressiva.em-cena .nivel-4{animation-delay:2.1s}
+  .js .figura-progressiva .corredor{stroke-dasharray:none;stroke-dashoffset:0;opacity:0}
+  .js .figura-progressiva.em-cena .corredor{animation:prisma-surgir .5s ease .1s forwards}
+}

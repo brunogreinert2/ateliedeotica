@@ -135,7 +135,7 @@ O site deixa de ser só o de um estabelecimento e vira uma fonte de
 informação em óptica e saúde visual. Pauta que o Bruno ditou, na ordem em
 que falou (a ordem de fazer é dele):
 
-1. **Teorema de Minkwitz e a verdade das progressivas.** Contra a promessa
+1. **FEITO em 2026-11-15 — `/guia/progressivas`**, com a figura animada (esquema pelo teorema; `figuras/progressiva.py`). Texto escrito por mim na voz do Bruno: **revisar**. **Teorema de Minkwitz e a verdade das progressivas.** Contra a promessa
    de "campo visual gigante": a adição deforma a superfície em volta como
    uma massa deforma o espaço-tempo — astigmatismo indesejado nas laterais,
    que cresce o DOBRO do ritmo em que a potência muda ao longo do corredor.

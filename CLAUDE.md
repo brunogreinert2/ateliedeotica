@@ -42,6 +42,7 @@ Preview: config `ateliedeotica` no `C:\Claude\.claude\launch.json`, porta 4187
 | `pecas/icone.svg` | o ícone da aba |
 | `pecas/figura-lente.html` | a lente convergente (`{{figura_lente}}`) |
 | `pecas/figura-lente-negativa.html` | a lente divergente, com foco virtual (`{{figura_lente_negativa}}`) |
+| `pecas/figura-progressiva.html` | duas progressivas, corredor longo × curto (`{{figura_progressiva}}`). GERADA por `figuras/progressiva.py` — mudar lá e rodar `python figuras/progressiva.py pecas/figura-progressiva.html` |
 | `pecas/formulario-agendar.html` | o formulário de `/agendar` (`{{formulario_agendar}}`) |
 | `casca/local.css`, `casca/local.js` | CSS e JS só desta casa (prisma, lente, simulações; envio do formulário) |
 | `imagens/antes-depois/` | pares `NN-antes.jpg` / `NN-depois.jpg`, 800×400 |

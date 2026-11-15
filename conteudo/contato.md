@@ -3,7 +3,7 @@ titulo: Contato
 descricao: Endereço, WhatsApp, e-mail e horários do Ateliê de Ótica — Rua Bom Jesus, 178, bairro Bom Jesus, Porto Alegre. De segunda a sexta, das 9h às 11h45 e das 13h30 às 18h.
 rota: /contato
 menu: Contato
-ordem: 12
+ordem: 13
 ---
 
 <p class="chapeu">Onde e quando</p>
