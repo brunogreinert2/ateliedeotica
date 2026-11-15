@@ -6,7 +6,7 @@ rota: /guia/ceratocone
 menu: Guia · Ceratocone
 nav: nao
 largura: leitura
-ordem: 5
+ordem: 8
 mensagem: Olá, Bruno! Li a página sobre ceratocone no site do Ateliê e queria conversar sobre o meu caso.
 ---
 

@@ -1,7 +1,7 @@
 ---
 titulo: Guia
 titulo_aba: Guia de óptica — Ateliê de Ótica
-descricao: Guia do Ateliê de Ótica — o que quase ninguém no setor explica, em linguagem direta. Astigmatismo, ceratocone e o que realmente ajuda a ler.
+descricao: Guia do Ateliê de Ótica — o que quase ninguém no setor explica, em linguagem direta. Miopia, hipermetropia, astigmatismo, presbiopia, ceratocone e o que realmente ajuda a ler.
 rota: /guia
 menu: Guia
 largura: leitura
@@ -18,12 +18,39 @@ enxergar de cada jeito.
 
 ::: cartoes
 ::: cartao
+### Miopia
+
+O longe perde o contorno. Por que isso acontece, o que significa o grau
+negativo e como armação, lente e montagem influenciam o resultado.
+
+[Ler sobre miopia](/guia/miopia)
+:::
+
+::: cartao
+### Hipermetropia
+
+A visão pode parecer boa e ainda assim cansar. O esforço para focar, o grau
+positivo e por que a montagem importa.
+
+[Ler sobre hipermetropia](/guia/hipermetropia)
+:::
+
+::: cartao
 ### Astigmatismo
 
 O borrão tem direção: um sentido do traço fica nítido, o outro escorre. O que
 é, como aparece na receita e por que a montagem da lente decide o resultado.
 
 [Ler sobre astigmatismo](/guia/astigmatismo)
+:::
+
+::: cartao
+### Presbiopia
+
+Por que a gente afasta o texto para ler, o que é a adição na receita e como
+a distância de trabalho orienta a escolha dos óculos para perto.
+
+[Ler sobre presbiopia](/guia/presbiopia)
 :::
 
 ::: cartao

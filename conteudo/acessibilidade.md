@@ -5,7 +5,7 @@ rota: /acessibilidade
 menu: Acessibilidade
 nav: nao
 largura: leitura
-ordem: 10
+ordem: 13
 ---
 
 <p class="chapeu">Colofão</p>

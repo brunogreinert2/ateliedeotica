@@ -6,7 +6,7 @@ rota: /guia/astigmatismo
 menu: Guia · Astigmatismo
 nav: nao
 largura: leitura
-ordem: 4
+ordem: 6
 mensagem: Olá, Bruno! Li a página sobre astigmatismo no site do Ateliê e queria fazer um óculos.
 ---
 

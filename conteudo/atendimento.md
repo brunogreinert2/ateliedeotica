@@ -5,7 +5,7 @@ rota: /atendimento
 menu: Atendimento
 nav: nao
 largura: leitura
-ordem: 6
+ordem: 9
 ---
 
 <p class="chapeu">Os quarenta minutos</p>
