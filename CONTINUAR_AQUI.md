@@ -60,6 +60,13 @@ de livros); ver "Três unidades" e "As escolhas de leitura" no CLAUDE.md dela.
 teria publicado o site em preto e branco. Corrigido lá — ver "Os temas" no
 `CLAUDE.md` do atelie-gerador.
 
+**Sessão 4 (Opus, 14/11):** as duas barras de cima viraram uma só —
+Φ · marca · menu · A− A+ Tema · Agendar · Ξ. Mudança na ferramenta
+(`atelie-gerador`, commit c85eb7b); detalhes em "Uma barra só" no CLAUDE.md
+de lá. Conferido em 320 a 1440 px. Os três `guia-*.md` novos (miopia,
+hipermetropia, presbiopia) estão soltos no disco, sem commit — não são desta
+sessão.
+
 ## Falta, com o Bruno
 
 1. **Dar o ok para publicar** a repaginação (ele ainda não leu os textos).
