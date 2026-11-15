@@ -62,7 +62,8 @@ teria publicado o site em preto e branco. Corrigido lá — ver "Os temas" no
 
 **Sessão 4 (Opus, 14/11):** as duas barras de cima viraram uma só —
 Φ · marca · menu · A− A+ Tema · Agendar · Ξ. Mudança na ferramenta
-(`atelie-gerador`, commit c85eb7b); detalhes em "Uma barra só" no CLAUDE.md
+(`atelie-gerador`, commits c85eb7b e 13bc9a0 — o segundo deu à barra as
+medidas do app-leitura e a deixou fixa com o A+); detalhes em "Uma barra só" no CLAUDE.md
 de lá. Conferido em 320 a 1440 px. Os três `guia-*.md` novos (miopia,
 hipermetropia, presbiopia) estão soltos no disco, sem commit — não são desta
 sessão.
