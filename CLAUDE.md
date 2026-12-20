@@ -8,6 +8,9 @@ Decisões que mandam: `C:\Claude\negocio\PROPOSTA-site-atelie.md` (este site) e
 `C:\Claude\negocio\PROPOSTA-duas-frentes.md` (a família).
 Estado e próximo passo: `CONTINUAR_AQUI.md`.
 
+Ferramentas do ecossistema: `C:\Claude\portico\ECOSSISTEMA.md`. Antes de
+escrever script novo, ver ali qual ferramenta já faz a tarefa (seção 2.2).
+
 ## O negócio, como ele é
 
 Ótica de bairro (Bom Jesus, Porto Alegre), loja aberta de segunda a sexta,
